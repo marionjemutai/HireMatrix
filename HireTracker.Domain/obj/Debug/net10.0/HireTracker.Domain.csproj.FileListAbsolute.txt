@@ -1,0 +1,12 @@
+C:\Users\ui\HireTracker\HireTracker.Domain\obj\Debug\net10.0\HireTracker.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ui\HireTracker\HireTracker.Domain\obj\Debug\net10.0\HireTracker.Domain.AssemblyInfoInputs.cache
+C:\Users\ui\HireTracker\HireTracker.Domain\obj\Debug\net10.0\HireTracker.Domain.AssemblyInfo.cs
+C:\Users\ui\HireTracker\HireTracker.Domain\obj\Debug\net10.0\HireTracker.Domain.csproj.CoreCompileInputs.cache
+C:\Users\ui\HireTracker\HireTracker.Domain\obj\Debug\net10.0\HireTracker.Domain.sourcelink.json
+C:\Users\ui\HireTracker\HireTracker.Domain\bin\Debug\net10.0\HireTracker.Domain.deps.json
+C:\Users\ui\HireTracker\HireTracker.Domain\bin\Debug\net10.0\HireTracker.Domain.dll
+C:\Users\ui\HireTracker\HireTracker.Domain\bin\Debug\net10.0\HireTracker.Domain.pdb
+C:\Users\ui\HireTracker\HireTracker.Domain\obj\Debug\net10.0\HireTracker.Domain.dll
+C:\Users\ui\HireTracker\HireTracker.Domain\obj\Debug\net10.0\refint\HireTracker.Domain.dll
+C:\Users\ui\HireTracker\HireTracker.Domain\obj\Debug\net10.0\HireTracker.Domain.pdb
+C:\Users\ui\HireTracker\HireTracker.Domain\obj\Debug\net10.0\ref\HireTracker.Domain.dll

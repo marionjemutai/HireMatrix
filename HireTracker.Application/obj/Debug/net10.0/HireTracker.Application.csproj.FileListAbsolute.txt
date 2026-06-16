@@ -1,0 +1,16 @@
+C:\Users\ui\HireTracker\HireTracker.Application\bin\Debug\net10.0\HireTracker.Application.deps.json
+C:\Users\ui\HireTracker\HireTracker.Application\bin\Debug\net10.0\HireTracker.Application.dll
+C:\Users\ui\HireTracker\HireTracker.Application\bin\Debug\net10.0\HireTracker.Application.pdb
+C:\Users\ui\HireTracker\HireTracker.Application\bin\Debug\net10.0\HireTracker.Domain.dll
+C:\Users\ui\HireTracker\HireTracker.Application\bin\Debug\net10.0\HireTracker.Domain.pdb
+C:\Users\ui\HireTracker\HireTracker.Application\obj\Debug\net10.0\HireTracker.Application.csproj.AssemblyReference.cache
+C:\Users\ui\HireTracker\HireTracker.Application\obj\Debug\net10.0\HireTracker.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ui\HireTracker\HireTracker.Application\obj\Debug\net10.0\HireTracker.Application.AssemblyInfoInputs.cache
+C:\Users\ui\HireTracker\HireTracker.Application\obj\Debug\net10.0\HireTracker.Application.AssemblyInfo.cs
+C:\Users\ui\HireTracker\HireTracker.Application\obj\Debug\net10.0\HireTracker.Application.csproj.CoreCompileInputs.cache
+C:\Users\ui\HireTracker\HireTracker.Application\obj\Debug\net10.0\HireTracker.Application.sourcelink.json
+C:\Users\ui\HireTracker\HireTracker.Application\obj\Debug\net10.0\HireTrac.CDD2AE64.Up2Date
+C:\Users\ui\HireTracker\HireTracker.Application\obj\Debug\net10.0\HireTracker.Application.dll
+C:\Users\ui\HireTracker\HireTracker.Application\obj\Debug\net10.0\refint\HireTracker.Application.dll
+C:\Users\ui\HireTracker\HireTracker.Application\obj\Debug\net10.0\HireTracker.Application.pdb
+C:\Users\ui\HireTracker\HireTracker.Application\obj\Debug\net10.0\ref\HireTracker.Application.dll

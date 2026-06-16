@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="HireTracker.API/HireTracker.API.csproj" />
+  <Project Path="HireTracker.Application/HireTracker.Application.csproj" />
+  <Project Path="HireTracker.Domain/HireTracker.Domain.csproj" />
+  <Project Path="HireTracker.Infrastructure/HireTracker.Infrastructure.csproj" />
+</Solution>
